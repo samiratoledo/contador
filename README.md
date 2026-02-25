@@ -4,7 +4,7 @@ Este projeto é uma aplicação simples desenvolvida para simular um contador de
 
 ## 🔗 Demonstração
 
-> ***Acesse o projeto aqui:** <br>
+> **Acesse o projeto aqui:** <br>
 (https://samiratoledo.github.io/contador/) 🚀
 
 ---
