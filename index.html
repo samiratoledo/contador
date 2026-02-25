@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relógio</title>
+</head>
+
+<body>
+    <h1 class="seg">0</h1>
+
+    <style>
+        body {
+            height: 90vh;
+            background-color: rgb(9, 9, 78);
+            color: white;
+            display: flex;
+            gap: 20%;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 100px;
+        }
+    </style>
+    <script>
+
+        let seg = document.querySelector(".seg")
+
+        let contseg = 0;
+
+        setInterval(() => {
+            contseg += 1;
+            seg.innerHTML = `${contseg}`;
+
+            if (contseg == 60) {
+                contseg = 0;
+                seg.innerHTML = `${contseg}`;
+            }
+        }, 1000);
+
+    </script>
+</body>
+
+</html>
